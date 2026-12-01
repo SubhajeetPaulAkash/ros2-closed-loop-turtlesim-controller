@@ -25,6 +25,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'circle_driver = turtle_controller.draw_circle:main',
         ],
     },
 )
